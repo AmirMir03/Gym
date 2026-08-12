@@ -1,0 +1,25 @@
+# Dependencies
+node_modules
+dist
+dist-electron
+release
+*.log
+.DS_Store
+.env
+.env.*
+*.local
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# Database (runtime)
+*.db
+*.sqlite
+
+# Misc
+asar-extract
+*.blockmap
+builder-effective-config.yaml
+builder-debug.yml
